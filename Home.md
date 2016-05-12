@@ -1,4 +1,4 @@
-Tere tulemast! # Rahaterminaatori Wiki lehele!
+Tere tulemast! <h1>Rahaterminaatori</h1> Wiki lehele!
 
 
 Maailma lõpp on lähedal, Skynet on maailma üle võtmas, robotid suudavad lasereid silmast pilduda nagu poleks homset.
