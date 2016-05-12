@@ -1,5 +1,5 @@
 <h1> RAHATERMINAATOR </h1>
-<h6>Termineerime su raha nagu poleks homset</h1> 
+<h6>Termineerime su raha nagu poleks homset</h6> 
 
 Tere tulemast! <b>Rahaterminaatori</b> Wiki lehele!
 
