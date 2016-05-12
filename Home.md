@@ -1,6 +1,9 @@
 Tere tulemast! Rahaterminaatori Wiki lehele!
 
-RahaTerminaator on mitte PlayTechi loojate poolt loodud raha terminaator. 
+Maailma lõpp on lähedal, Skynet on maailma üle võtmas, robotid suudavad lasereid silmast pilduda nagu poleks homset.
 
-Me termineerime su raha ja hea õnne korral termineerite te meie raha. 
+RahaTerminaator aitab melanhoolsusest üle saada!
 
+Kasutades rahaterminaatorit, termineeritakse viimnegi raha ühik siit maailmast.
+
+Nii et võta oma krediitkaart näppu ja vajuta näpuga termineeri!!! Kellel seda raha ikka vaja on???
