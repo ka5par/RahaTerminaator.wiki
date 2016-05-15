@@ -12,3 +12,5 @@ Kasutades <b>rahaterminaatorit</b>, termineeritakse viimnegi rahaühik su rahako
 Nii et võta oma krediitkaart näppu ja vajuta näpuga termineeri!!! 
 
 Kellel seda raha ikka vaja on???
+
+ #TermineerimeRaha
