@@ -1,13 +1,10 @@
-<center> <h1> RAHATERMINAATOR </h1> </center>
+<h1> RAHATERMINAATOR </h1> 
 <h6>Termineerime su raha nagu poleks homset</h6> 
-
-Tere tulemast! <b>Rahaterminaatori</b> Wiki lehele!
-
 
 Maailma lõpp on lähedal, <u>Skynet</u> on maailma üle võtmas, <u>robotid</u> suudavad <b>lasereid</b> silmast pilduda nagu poleks homset.
 
-Oled <b> melanhoolne </b> tuleviku suhtes ?
-
+* Oled <b> melanhoolne </b> tuleviku suhtes ?
+* Palju raha, aga ei tea mida teha ? 
 
 <b>RAHATERMINAATOR</b> aitab sind.
 
