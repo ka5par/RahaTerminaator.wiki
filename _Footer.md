@@ -1,1 +1,1 @@
-Karl Kaspar Haavel & Ove-Liis Mahhov
+Karl Kaspar Haavel & Ove Liis Mahhov
