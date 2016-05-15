@@ -1,16 +1,13 @@
-<h1> RAHATERMINAATOR </h1> 
-<h6>Termineerime su raha nagu poleks homset</h6> 
+<h1>Rahaterminaator</h1>
 
-Maailma lõpp on lähedal, Skynet on maailma üle võtmas, <u>robotid</u> suudavad <b>lasereid</b> silmast pilduda nagu poleks homset.
+Maailma lõpp on lähedal, Skynet on maailma üle võtmas, robotid suudavad lasereid silmast pilduda nagu poleks homset.
 
 * Oled melanhoolne  tuleviku suhtes ?
 * Palju raha, aga ei tea mida teha ? 
 
 <b>RAHATERMINAATOR</b> aitab sind.
 
-
 Kasutades <b>rahaterminaatorit</b>, termineeritakse viimnegi rahaühik su rahakotist ja siit maailmast.
-
 
 Nii et võta oma krediitkaart näppu ja vajuta näpuga termineeri!!! 
 
