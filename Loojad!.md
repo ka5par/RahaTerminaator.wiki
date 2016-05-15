@@ -1,4 +1,4 @@
-Rahaterminaatori loojad on: 
+<h1>Loojad</h1>
 
 <b>Karl Kaspar Haavel</b> (Back-end): 
 
