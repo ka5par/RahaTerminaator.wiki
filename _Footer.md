@@ -1,1 +1,1 @@
-<b>Rahaterminaator</b>
+Karl Kaspar Haavel & Ove-Liis Mahhov
