@@ -9,10 +9,10 @@ Maailma lõpp on lähedal, <u>Skynet</u> on maailma üle võtmas, <u>robotid</u>
 <b>RAHATERMINAATOR</b> aitab sind.
 
 
-Kasutades <b>rahaterminaatorit</b>, <u><u>termineeritakse</u></u> viimnegi raha ühik su rahakotist ja siit maailmast.
+Kasutades <b>rahaterminaatorit</b>, termineeritakse viimnegi rahaühik su rahakotist ja siit maailmast.
 
 
-Nii et võta oma <u>krediitkaart</u> näppu ja vajuta näpuga termineeri!!! 
+Nii et võta oma krediitkaart näppu ja vajuta näpuga termineeri!!! 
 
 Kellel seda raha ikka vaja on???
 
