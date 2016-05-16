@@ -1,6 +1,6 @@
 Rahaterminaatori kasutamine on lihtne nagu 1, 2 ja 3 - sellega saab hakkama iga krediitkaardiga idioot. 
 
-1- Vajutada kohe <b>PLAY</b>. Sulle antakse 500 eurot (!) alguskrediiti - kasuta seda hästi.
+1- Vajuta kohe <b>PLAY</b>. Sulle antakse 500 eurot (!) alguskrediiti - kasuta seda hästi.
 
 ![PeaMenüü](http://i.imgur.com/ulVePch.png)
 
