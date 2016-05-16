@@ -19,7 +19,7 @@ Rahaterminaatori kasutamine on lihtne nagu 1, 2 ja 3 - sellega saab hakkama iga 
 
 4 - Raha otsas?  Vajuta <b>EXIT</b> ning seejärel avaaknas <b>LISA RAHA</B>.
 
-5 - Sisesta oma krediitkaardi andmed. Me ei salvesta neid mitte kuhugi, eelkõige mitte faili, mille nimi on "salainfo". Seejärel vajuta <b>LISA RAHA</B>, <b>EXIT</b> ja <b>PLAY</b>. Naudi - ehk seekord veab rohkem!
+5 - Sisesta oma krediitkaardi andmed. Me ei salvesta neid mitte kuhugi, eelkõige mitte faili, mille nimi on "salainfo". 
 
 ![LISARAHA](http://i.imgur.com/9x6PsJW.png)
 
